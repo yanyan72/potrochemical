@@ -1,0 +1,29 @@
+table,condition,variant,archive_field,statistic,recomputed,direct_3dp,displayed
+S2A,"Marginal, 1× bias, two 12-step events",point,recall,mean,8.055555555555555800,8.056,8.060
+S2A,"Marginal, 1× bias, two 12-step events",ewma,recall,mean,16.944444444444444800,16.944,16.940
+S2A,"Marginal, 1× bias, two 12-step events",point,f1,mean,0.123498551688572076,0.123,0.124
+S2A,"Conditional, 1× bias, two 12-step events",point,recall,mean,10.763888888888888600,10.764,10.760
+S2A,"Conditional, 1× bias, two 12-step events",ewma,recall,mean,39.02777777777777800,39.028,39.030
+S2A,"Conditional, 2× bias",sma,post_event_fpr,mean,34.68148394037252100,34.681,34.680
+S2A,"Conditional, 2× bias",ewma,post_event_fpr,mean,21.833890163321904200,21.834,21.830
+S2B,12-step event starting 6 steps before transition,ewma,recall,mean,15.902777777777777800,15.903,15.900
+S2B,12-step event starting 6 steps before transition,carry,recall,mean,34.16666666666666600,34.167,34.170
+S2B,12-step event starting 6 steps before transition,ewma,post_event_fpr,mean,5.3472222222222223600,5.347,5.350
+S2B,12-step event starting 6 steps before transition,carry,post_event_fpr,mean,8.47222222222222200,8.472,8.470
+S2B,"Clean copy, 12-step record delay",ewma,clean_channel_fpr,mean,0.7175925925925925400,0.718,0.720
+S2B,"Clean copy, 12-step record delay",carry,clean_channel_fpr,mean,41.180555555555555200,41.181,41.180
+S3,12-step event,point,f1,mean,0.142460067417921056,0.142,0.143
+S3,12-step event,point,f1,sample SD,0.02646376352209576879426591610,0.026,0.027
+S3,12-step event,point,recall,mean,9.722222222222222400,9.722,9.720
+S3,12-step event,point,post_event_fpr,mean,1.1805555555555555200,1.181,1.180
+S3,12-step event,ewma,recall,mean,35.13888888888888800,35.139,35.140
+S3,12-step event,ewma,post_event_fpr,mean,10.694444444444444400,10.694,10.690
+S3,12-step event,cusum,recall,mean,31.18055555555555800,31.181,31.180
+S3,12-step event,cusum,post_event_fpr,mean,44.72222222222222400,44.722,44.720
+S3,24-step event,point,recall,mean,9.58333333333333300,9.583,9.580
+S3,24-step event,point,post_event_fpr,mean,1.0416666666666666400,1.042,1.040
+S3,24-step event,ewma,recall,mean,50.20833333333333600,50.208,50.210
+S3,24-step event,ewma,post_event_fpr,mean,11.319444444444444200,11.319,11.320
+S3,24-step event,cusum,f1,mean,0.39749459868872422,0.397,0.398
+S3,24-step event,cusum,recall,mean,55.27777777777777800,55.278,55.280
+S3,24-step event,cusum,post_event_fpr,mean,77.1527777777777800,77.153,77.150

@@ -1,0 +1,31 @@
+view,scenario,arm,mae
+correct_clean,Timely · clean,N,1.57143746715714167
+correct_clean,Timely · clean,NG,1.58776190093254764
+correct_clean,Timely · clean,SG,1.57430890788481512
+correct_clean,Timely · clean,SR,1.5728910386153727
+correct_clean,Timely · clean,SA,1.57304883428544929
+correct_drift1,Timely · weak drift,N,1.58138619955634592
+correct_drift1,Timely · weak drift,NG,1.59508014479453406
+correct_drift1,Timely · weak drift,SG,1.58312445565460502
+correct_drift1,Timely · weak drift,SR,1.58158974736636045
+correct_drift1,Timely · weak drift,SA,1.58191635237736454
+correct_bias4,Timely · strong bias,N,1.71676815413471991
+correct_bias4,Timely · strong bias,NG,1.65787179301759552
+correct_bias4,Timely · strong bias,SG,1.66720349155088028
+correct_bias4,Timely · strong bias,SR,1.71461000651148427
+correct_bias4,Timely · strong bias,SA,1.66688159747331684
+delay12_clean,12-step delay · clean,N,1.57831405211496039
+delay12_clean,12-step delay · clean,NG,1.59212453465763689
+delay12_clean,12-step delay · clean,SG,1.57751349809847689
+delay12_clean,12-step delay · clean,SR,1.57951931092590621
+delay12_clean,12-step delay · clean,SA,1.57677094078348546
+delay12_drift1,12-step delay · weak drift,N,1.58776471804516577
+delay12_drift1,12-step delay · weak drift,NG,1.59973073725928202
+delay12_drift1,12-step delay · weak drift,SG,1.58672198305441164
+delay12_drift1,12-step delay · weak drift,SR,1.58757015919173605
+delay12_drift1,12-step delay · weak drift,SA,1.58612438006344585
+delay12_bias4,12-step delay · strong bias,N,1.71968105666262118
+delay12_bias4,12-step delay · strong bias,NG,1.65267543885431548
+delay12_bias4,12-step delay · strong bias,SG,1.65693514889361492
+delay12_bias4,12-step delay · strong bias,SR,1.7169123559750857
+delay12_bias4,12-step delay · strong bias,SA,1.65725158523359998

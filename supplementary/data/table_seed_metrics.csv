@@ -1,0 +1,276 @@
+table,condition,variant,archive,archive_field,seed,value
+S1,"Pooled reference, marginal residual",pooled_marginal,E1b,precision,42,0.4666666666666667
+S1,"Pooled reference, marginal residual",pooled_marginal,E1b,precision,43,0.3269230769230769
+S1,"Pooled reference, marginal residual",pooled_marginal,E1b,precision,44,0.4895833333333333
+S1,"Pooled reference, marginal residual",pooled_marginal,E1b,precision,45,0.4406779661016949
+S1,"Pooled reference, marginal residual",pooled_marginal,E1b,precision,46,0.4411764705882353
+S1,"Pooled reference, marginal residual",pooled_marginal,E1b,recall,42,0.36363636363636365
+S1,"Pooled reference, marginal residual",pooled_marginal,E1b,recall,43,0.33116883116883117
+S1,"Pooled reference, marginal residual",pooled_marginal,E1b,recall,44,0.3051948051948052
+S1,"Pooled reference, marginal residual",pooled_marginal,E1b,recall,45,0.33766233766233766
+S1,"Pooled reference, marginal residual",pooled_marginal,E1b,recall,46,0.2922077922077922
+S1,"Pooled reference, marginal residual",pooled_marginal,E1b,f1,42,0.40875912408759124
+S1,"Pooled reference, marginal residual",pooled_marginal,E1b,f1,43,0.32903225806451614
+S1,"Pooled reference, marginal residual",pooled_marginal,E1b,f1,44,0.376
+S1,"Pooled reference, marginal residual",pooled_marginal,E1b,f1,45,0.38235294117647056
+S1,"Pooled reference, marginal residual",pooled_marginal,E1b,f1,46,0.3515625
+S1,"Pooled reference, marginal residual",pooled_marginal,E1b,average_precision,42,0.38978923295467616
+S1,"Pooled reference, marginal residual",pooled_marginal,E1b,average_precision,43,0.3057485360004718
+S1,"Pooled reference, marginal residual",pooled_marginal,E1b,average_precision,44,0.31767882175333817
+S1,"Pooled reference, marginal residual",pooled_marginal,E1b,average_precision,45,0.3505808461167925
+S1,"Pooled reference, marginal residual",pooled_marginal,E1b,average_precision,46,0.336079940516221
+S1,"Pooled reference, marginal residual",pooled_marginal,E1b,bystander_fpr,42,0.012987012987012988
+S1,"Pooled reference, marginal residual",pooled_marginal,E1b,bystander_fpr,43,0.025974025974025976
+S1,"Pooled reference, marginal residual",pooled_marginal,E1b,bystander_fpr,44,0.003246753246753247
+S1,"Pooled reference, marginal residual",pooled_marginal,E1b,bystander_fpr,45,0.00974025974025974
+S1,"Pooled reference, marginal residual",pooled_marginal,E1b,bystander_fpr,46,0.01948051948051948
+S1,"Regime-conditioned reference, marginal residual",regime_marginal,E1b,precision,42,0.5780346820809249
+S1,"Regime-conditioned reference, marginal residual",regime_marginal,E1b,precision,43,0.5176470588235295
+S1,"Regime-conditioned reference, marginal residual",regime_marginal,E1b,precision,44,0.6538461538461539
+S1,"Regime-conditioned reference, marginal residual",regime_marginal,E1b,precision,45,0.6241610738255033
+S1,"Regime-conditioned reference, marginal residual",regime_marginal,E1b,precision,46,0.676829268292683
+S1,"Regime-conditioned reference, marginal residual",regime_marginal,E1b,recall,42,0.6493506493506493
+S1,"Regime-conditioned reference, marginal residual",regime_marginal,E1b,recall,43,0.5714285714285714
+S1,"Regime-conditioned reference, marginal residual",regime_marginal,E1b,recall,44,0.6623376623376623
+S1,"Regime-conditioned reference, marginal residual",regime_marginal,E1b,recall,45,0.6038961038961039
+S1,"Regime-conditioned reference, marginal residual",regime_marginal,E1b,recall,46,0.7207792207792207
+S1,"Regime-conditioned reference, marginal residual",regime_marginal,E1b,f1,42,0.6116207951070336
+S1,"Regime-conditioned reference, marginal residual",regime_marginal,E1b,f1,43,0.5432098765432098
+S1,"Regime-conditioned reference, marginal residual",regime_marginal,E1b,f1,44,0.6580645161290323
+S1,"Regime-conditioned reference, marginal residual",regime_marginal,E1b,f1,45,0.6138613861386139
+S1,"Regime-conditioned reference, marginal residual",regime_marginal,E1b,f1,46,0.6981132075471698
+S1,"Regime-conditioned reference, marginal residual",regime_marginal,E1b,average_precision,42,0.6966077381290425
+S1,"Regime-conditioned reference, marginal residual",regime_marginal,E1b,average_precision,43,0.60440005012986
+S1,"Regime-conditioned reference, marginal residual",regime_marginal,E1b,average_precision,44,0.6993943542096035
+S1,"Regime-conditioned reference, marginal residual",regime_marginal,E1b,average_precision,45,0.6530032159028232
+S1,"Regime-conditioned reference, marginal residual",regime_marginal,E1b,average_precision,46,0.7628398934000397
+S1,"Regime-conditioned reference, marginal residual",regime_marginal,E1b,bystander_fpr,42,0.00974025974025974
+S1,"Regime-conditioned reference, marginal residual",regime_marginal,E1b,bystander_fpr,43,0.012987012987012988
+S1,"Regime-conditioned reference, marginal residual",regime_marginal,E1b,bystander_fpr,44,0.003246753246753247
+S1,"Regime-conditioned reference, marginal residual",regime_marginal,E1b,bystander_fpr,45,0.00974025974025974
+S1,"Regime-conditioned reference, marginal residual",regime_marginal,E1b,bystander_fpr,46,0.016233766233766232
+S1,"Regime-conditioned reference, conditional residual",regime_conditional,E1b,precision,42,0.4
+S1,"Regime-conditioned reference, conditional residual",regime_conditional,E1b,precision,43,0.41596638655462187
+S1,"Regime-conditioned reference, conditional residual",regime_conditional,E1b,precision,44,0.39552238805970147
+S1,"Regime-conditioned reference, conditional residual",regime_conditional,E1b,precision,45,0.42857142857142855
+S1,"Regime-conditioned reference, conditional residual",regime_conditional,E1b,precision,46,0.4225352112676056
+S1,"Regime-conditioned reference, conditional residual",regime_conditional,E1b,recall,42,0.7012987012987013
+S1,"Regime-conditioned reference, conditional residual",regime_conditional,E1b,recall,43,0.6428571428571429
+S1,"Regime-conditioned reference, conditional residual",regime_conditional,E1b,recall,44,0.6883116883116883
+S1,"Regime-conditioned reference, conditional residual",regime_conditional,E1b,recall,45,0.6818181818181818
+S1,"Regime-conditioned reference, conditional residual",regime_conditional,E1b,recall,46,0.7792207792207793
+S1,"Regime-conditioned reference, conditional residual",regime_conditional,E1b,f1,42,0.5094339622641509
+S1,"Regime-conditioned reference, conditional residual",regime_conditional,E1b,f1,43,0.5051020408163265
+S1,"Regime-conditioned reference, conditional residual",regime_conditional,E1b,f1,44,0.5023696682464455
+S1,"Regime-conditioned reference, conditional residual",regime_conditional,E1b,f1,45,0.5263157894736842
+S1,"Regime-conditioned reference, conditional residual",regime_conditional,E1b,f1,46,0.547945205479452
+S1,"Regime-conditioned reference, conditional residual",regime_conditional,E1b,average_precision,42,0.5887787729779307
+S1,"Regime-conditioned reference, conditional residual",regime_conditional,E1b,average_precision,43,0.5012404314587352
+S1,"Regime-conditioned reference, conditional residual",regime_conditional,E1b,average_precision,44,0.5966838201277488
+S1,"Regime-conditioned reference, conditional residual",regime_conditional,E1b,average_precision,45,0.5540735879050184
+S1,"Regime-conditioned reference, conditional residual",regime_conditional,E1b,average_precision,46,0.6578700975365228
+S1,"Regime-conditioned reference, conditional residual",regime_conditional,E1b,bystander_fpr,42,0.30844155844155846
+S1,"Regime-conditioned reference, conditional residual",regime_conditional,E1b,bystander_fpr,43,0.20454545454545456
+S1,"Regime-conditioned reference, conditional residual",regime_conditional,E1b,bystander_fpr,44,0.32792207792207795
+S1,"Regime-conditioned reference, conditional residual",regime_conditional,E1b,bystander_fpr,45,0.2922077922077922
+S1,"Regime-conditioned reference, conditional residual",regime_conditional,E1b,bystander_fpr,46,0.32792207792207795
+S2A,"Marginal, 1× bias, two 12-step events",point,release,recall,42,0.09722222222222222
+S2A,"Marginal, 1× bias, two 12-step events",point,release,recall,43,0.0763888888888889
+S2A,"Marginal, 1× bias, two 12-step events",point,release,recall,44,0.07291666666666667
+S2A,"Marginal, 1× bias, two 12-step events",point,release,recall,45,0.0763888888888889
+S2A,"Marginal, 1× bias, two 12-step events",point,release,recall,46,0.0798611111111111
+S2A,"Marginal, 1× bias, two 12-step events",ewma,release,recall,42,0.20833333333333334
+S2A,"Marginal, 1× bias, two 12-step events",ewma,release,recall,43,0.1388888888888889
+S2A,"Marginal, 1× bias, two 12-step events",ewma,release,recall,44,0.16319444444444445
+S2A,"Marginal, 1× bias, two 12-step events",ewma,release,recall,45,0.11805555555555555
+S2A,"Marginal, 1× bias, two 12-step events",ewma,release,recall,46,0.21875
+S2A,"Marginal, 1× bias, two 12-step events",point,release,f1,42,0.1432225063938619
+S2A,"Marginal, 1× bias, two 12-step events",point,release,f1,43,0.1134020618556701
+S2A,"Marginal, 1× bias, two 12-step events",point,release,f1,44,0.11764705882352941
+S2A,"Marginal, 1× bias, two 12-step events",point,release,f1,45,0.11956521739130435
+S2A,"Marginal, 1× bias, two 12-step events",point,release,f1,46,0.12365591397849462
+S2A,"Marginal, 1× bias, two 12-step events",ewma,release,f1,42,0.22140221402214022
+S2A,"Marginal, 1× bias, two 12-step events",ewma,release,f1,43,0.15873015873015872
+S2A,"Marginal, 1× bias, two 12-step events",ewma,release,f1,44,0.24415584415584415
+S2A,"Marginal, 1× bias, two 12-step events",ewma,release,f1,45,0.17480719794344474
+S2A,"Marginal, 1× bias, two 12-step events",ewma,release,f1,46,0.27692307692307694
+S2A,"Conditional, 1× bias, two 12-step events",point,release,recall,42,0.1423611111111111
+S2A,"Conditional, 1× bias, two 12-step events",point,release,recall,43,0.12152777777777778
+S2A,"Conditional, 1× bias, two 12-step events",point,release,recall,44,0.0763888888888889
+S2A,"Conditional, 1× bias, two 12-step events",point,release,recall,45,0.1284722222222222
+S2A,"Conditional, 1× bias, two 12-step events",point,release,recall,46,0.06944444444444445
+S2A,"Conditional, 1× bias, two 12-step events",ewma,release,recall,42,0.40625
+S2A,"Conditional, 1× bias, two 12-step events",ewma,release,recall,43,0.3715277777777778
+S2A,"Conditional, 1× bias, two 12-step events",ewma,release,recall,44,0.375
+S2A,"Conditional, 1× bias, two 12-step events",ewma,release,recall,45,0.3819444444444444
+S2A,"Conditional, 1× bias, two 12-step events",ewma,release,recall,46,0.4166666666666667
+S2A,"Conditional, 1× bias, two 12-step events",point,release,f1,42,0.20048899755501223
+S2A,"Conditional, 1× bias, two 12-step events",point,release,f1,43,0.17994858611825193
+S2A,"Conditional, 1× bias, two 12-step events",point,release,f1,44,0.11311053984575835
+S2A,"Conditional, 1× bias, two 12-step events",point,release,f1,45,0.18181818181818182
+S2A,"Conditional, 1× bias, two 12-step events",point,release,f1,46,0.10416666666666667
+S2A,"Conditional, 1× bias, two 12-step events",ewma,release,f1,42,0.39661016949152544
+S2A,"Conditional, 1× bias, two 12-step events",ewma,release,f1,43,0.4068441064638783
+S2A,"Conditional, 1× bias, two 12-step events",ewma,release,f1,44,0.44171779141104295
+S2A,"Conditional, 1× bias, two 12-step events",ewma,release,f1,45,0.4166666666666667
+S2A,"Conditional, 1× bias, two 12-step events",ewma,release,f1,46,0.42857142857142855
+S2A,"Marginal, 4-step events",point,release,f1,42,0.055865921787709494
+S2A,"Marginal, 4-step events",point,release,f1,43,0.07692307692307693
+S2A,"Marginal, 4-step events",point,release,f1,44,0.10457516339869281
+S2A,"Marginal, 4-step events",point,release,f1,45,0.08536585365853659
+S2A,"Marginal, 4-step events",point,release,f1,46,0.08484848484848485
+S2A,"Marginal, 4-step events",ewma,release,f1,42,0.02702702702702703
+S2A,"Marginal, 4-step events",ewma,release,f1,43,0.0076045627376425855
+S2A,"Marginal, 4-step events",ewma,release,f1,44,0.14457831325301204
+S2A,"Marginal, 4-step events",ewma,release,f1,45,0.024096385542168676
+S2A,"Marginal, 4-step events",ewma,release,f1,46,0.06030150753768844
+S2A,"Marginal, 4× bias",point,release,f1,42,0.8530805687203792
+S2A,"Marginal, 4× bias",point,release,f1,43,0.8598130841121495
+S2A,"Marginal, 4× bias",point,release,f1,44,0.8855721393034826
+S2A,"Marginal, 4× bias",point,release,f1,45,0.8820678513731826
+S2A,"Marginal, 4× bias",point,release,f1,46,0.8760064412238325
+S2A,"Marginal, 4× bias",ewma,release,f1,42,0.6084848484848485
+S2A,"Marginal, 4× bias",ewma,release,f1,43,0.612590799031477
+S2A,"Marginal, 4× bias",ewma,release,f1,44,0.7416058394160584
+S2A,"Marginal, 4× bias",ewma,release,f1,45,0.7015558698727016
+S2A,"Marginal, 4× bias",ewma,release,f1,46,0.6597131681877445
+S2A,"Conditional, 2× bias",sma,E1e,f1,42,0.4921875
+S2A,"Conditional, 2× bias",sma,E1e,f1,43,0.41139240506329117
+S2A,"Conditional, 2× bias",sma,E1e,f1,44,0.45796064400715564
+S2A,"Conditional, 2× bias",sma,E1e,f1,45,0.4665461121157324
+S2A,"Conditional, 2× bias",sma,E1e,f1,46,0.42045454545454547
+S2A,"Conditional, 2× bias",ewma,E1e,f1,42,0.5991902834008097
+S2A,"Conditional, 2× bias",ewma,E1e,f1,43,0.5203252032520326
+S2A,"Conditional, 2× bias",ewma,E1e,f1,44,0.5374771480804388
+S2A,"Conditional, 2× bias",ewma,E1e,f1,45,0.5561497326203209
+S2A,"Conditional, 2× bias",ewma,E1e,f1,46,0.5487804878048781
+S2A,"Conditional, 2× bias",sma,E1e,post_event_fpr,42,0.34328358208955223
+S2A,"Conditional, 2× bias",sma,E1e,post_event_fpr,43,0.3829787234042553
+S2A,"Conditional, 2× bias",sma,E1e,post_event_fpr,44,0.31679389312977096
+S2A,"Conditional, 2× bias",sma,E1e,post_event_fpr,45,0.3483606557377049
+S2A,"Conditional, 2× bias",sma,E1e,post_event_fpr,46,0.34265734265734266
+S2A,"Conditional, 2× bias",ewma,E1e,post_event_fpr,42,0.21641791044776118
+S2A,"Conditional, 2× bias",ewma,E1e,post_event_fpr,43,0.22340425531914893
+S2A,"Conditional, 2× bias",ewma,E1e,post_event_fpr,44,0.1984732824427481
+S2A,"Conditional, 2× bias",ewma,E1e,post_event_fpr,45,0.2540983606557377
+S2A,"Conditional, 2× bias",ewma,E1e,post_event_fpr,46,0.1993006993006993
+S2B,12-step event starting 6 steps before transition,ewma,E1g,recall,42,0.14583333333333334
+S2B,12-step event starting 6 steps before transition,ewma,E1g,recall,43,0.22569444444444445
+S2B,12-step event starting 6 steps before transition,ewma,E1g,recall,44,0.1388888888888889
+S2B,12-step event starting 6 steps before transition,ewma,E1g,recall,45,0.15625
+S2B,12-step event starting 6 steps before transition,ewma,E1g,recall,46,0.1284722222222222
+S2B,12-step event starting 6 steps before transition,carry,E1g,recall,42,0.3472222222222222
+S2B,12-step event starting 6 steps before transition,carry,E1g,recall,43,0.4236111111111111
+S2B,12-step event starting 6 steps before transition,carry,E1g,recall,44,0.2881944444444444
+S2B,12-step event starting 6 steps before transition,carry,E1g,recall,45,0.3576388888888889
+S2B,12-step event starting 6 steps before transition,carry,E1g,recall,46,0.2916666666666667
+S2B,12-step event starting 6 steps before transition,ewma,E1g,post_event_fpr,42,0.0763888888888889
+S2B,12-step event starting 6 steps before transition,ewma,E1g,post_event_fpr,43,0.06597222222222222
+S2B,12-step event starting 6 steps before transition,ewma,E1g,post_event_fpr,44,0.04513888888888889
+S2B,12-step event starting 6 steps before transition,ewma,E1g,post_event_fpr,45,0.020833333333333332
+S2B,12-step event starting 6 steps before transition,ewma,E1g,post_event_fpr,46,0.059027777777777776
+S2B,12-step event starting 6 steps before transition,carry,E1g,post_event_fpr,42,0.1111111111111111
+S2B,12-step event starting 6 steps before transition,carry,E1g,post_event_fpr,43,0.09375
+S2B,12-step event starting 6 steps before transition,carry,E1g,post_event_fpr,44,0.07291666666666667
+S2B,12-step event starting 6 steps before transition,carry,E1g,post_event_fpr,45,0.05555555555555555
+S2B,12-step event starting 6 steps before transition,carry,E1g,post_event_fpr,46,0.09027777777777778
+S2B,"Clean copy, 12-step record delay",ewma,E1g,clean_channel_fpr,42,0.006944444444444444
+S2B,"Clean copy, 12-step record delay",ewma,E1g,clean_channel_fpr,43,0.0023148148148148147
+S2B,"Clean copy, 12-step record delay",ewma,E1g,clean_channel_fpr,44,0.018518518518518517
+S2B,"Clean copy, 12-step record delay",ewma,E1g,clean_channel_fpr,45,0.0011574074074074073
+S2B,"Clean copy, 12-step record delay",ewma,E1g,clean_channel_fpr,46,0.006944444444444444
+S2B,"Clean copy, 12-step record delay",carry,E1g,clean_channel_fpr,42,0.39467592592592593
+S2B,"Clean copy, 12-step record delay",carry,E1g,clean_channel_fpr,43,0.4270833333333333
+S2B,"Clean copy, 12-step record delay",carry,E1g,clean_channel_fpr,44,0.4224537037037037
+S2B,"Clean copy, 12-step record delay",carry,E1g,clean_channel_fpr,45,0.41203703703703703
+S2B,"Clean copy, 12-step record delay",carry,E1g,clean_channel_fpr,46,0.4027777777777778
+S3,12-step event,point,E1f,f1,42,0.14925373134328357
+S3,12-step event,point,E1f,f1,43,0.183206106870229
+S3,12-step event,point,E1f,f1,44,0.1134020618556701
+S3,12-step event,point,E1f,f1,45,0.13953488372093023
+S3,12-step event,point,E1f,f1,46,0.12690355329949238
+S3,12-step event,point,E1f,recall,42,0.10416666666666667
+S3,12-step event,point,E1f,recall,43,0.125
+S3,12-step event,point,E1f,recall,44,0.0763888888888889
+S3,12-step event,point,E1f,recall,45,0.09375
+S3,12-step event,point,E1f,recall,46,0.08680555555555555
+S3,12-step event,point,E1f,post_event_fpr,42,0.013888888888888888
+S3,12-step event,point,E1f,post_event_fpr,43,0.0
+S3,12-step event,point,E1f,post_event_fpr,44,0.017361111111111112
+S3,12-step event,point,E1f,post_event_fpr,45,0.013888888888888888
+S3,12-step event,point,E1f,post_event_fpr,46,0.013888888888888888
+S3,12-step event,ewma,E1f,f1,42,0.45681381957773515
+S3,12-step event,ewma,E1f,f1,43,0.4600389863547758
+S3,12-step event,ewma,E1f,f1,44,0.324
+S3,12-step event,ewma,E1f,f1,45,0.4204081632653061
+S3,12-step event,ewma,E1f,f1,46,0.3165735567970205
+S3,12-step event,ewma,E1f,recall,42,0.4131944444444444
+S3,12-step event,ewma,E1f,recall,43,0.4097222222222222
+S3,12-step event,ewma,E1f,recall,44,0.28125
+S3,12-step event,ewma,E1f,recall,45,0.3576388888888889
+S3,12-step event,ewma,E1f,recall,46,0.2951388888888889
+S3,12-step event,ewma,E1f,post_event_fpr,42,0.10416666666666667
+S3,12-step event,ewma,E1f,post_event_fpr,43,0.12152777777777778
+S3,12-step event,ewma,E1f,post_event_fpr,44,0.04513888888888889
+S3,12-step event,ewma,E1f,post_event_fpr,45,0.14930555555555555
+S3,12-step event,ewma,E1f,post_event_fpr,46,0.11458333333333333
+S3,12-step event,cusum,E1f,f1,42,0.26356589147286824
+S3,12-step event,cusum,E1f,f1,43,0.30997304582210244
+S3,12-step event,cusum,E1f,f1,44,0.1828978622327791
+S3,12-step event,cusum,E1f,f1,45,0.25766871165644173
+S3,12-step event,cusum,E1f,f1,46,0.21782178217821782
+S3,12-step event,cusum,E1f,recall,42,0.2951388888888889
+S3,12-step event,cusum,E1f,recall,43,0.3993055555555556
+S3,12-step event,cusum,E1f,recall,44,0.2673611111111111
+S3,12-step event,cusum,E1f,recall,45,0.2916666666666667
+S3,12-step event,cusum,E1f,recall,46,0.3055555555555556
+S3,12-step event,cusum,E1f,post_event_fpr,42,0.4930555555555556
+S3,12-step event,cusum,E1f,post_event_fpr,43,0.46875
+S3,12-step event,cusum,E1f,post_event_fpr,44,0.3715277777777778
+S3,12-step event,cusum,E1f,post_event_fpr,45,0.5208333333333334
+S3,12-step event,cusum,E1f,post_event_fpr,46,0.3819444444444444
+S3,24-step event,point,E1f,f1,42,0.1701534170153417
+S3,24-step event,point,E1f,f1,43,0.18156424581005587
+S3,24-step event,point,E1f,f1,44,0.1312410841654779
+S3,24-step event,point,E1f,f1,45,0.15647226173541964
+S3,24-step event,point,E1f,f1,46,0.1384180790960452
+S3,24-step event,point,E1f,recall,42,0.10590277777777778
+S3,24-step event,point,E1f,recall,43,0.11284722222222222
+S3,24-step event,point,E1f,recall,44,0.0798611111111111
+S3,24-step event,point,E1f,recall,45,0.0954861111111111
+S3,24-step event,point,E1f,recall,46,0.08506944444444445
+S3,24-step event,point,E1f,post_event_fpr,42,0.003472222222222222
+S3,24-step event,point,E1f,post_event_fpr,43,0.017361111111111112
+S3,24-step event,point,E1f,post_event_fpr,44,0.006944444444444444
+S3,24-step event,point,E1f,post_event_fpr,45,0.010416666666666666
+S3,24-step event,point,E1f,post_event_fpr,46,0.013888888888888888
+S3,24-step event,ewma,E1f,f1,42,0.6490196078431373
+S3,24-step event,ewma,E1f,f1,43,0.6002014098690835
+S3,24-step event,ewma,E1f,f1,44,0.5048923679060665
+S3,24-step event,ewma,E1f,f1,45,0.6357214934409687
+S3,24-step event,ewma,E1f,f1,46,0.4870259481037924
+S3,24-step event,ewma,E1f,recall,42,0.5746527777777778
+S3,24-step event,ewma,E1f,recall,43,0.5173611111111112
+S3,24-step event,ewma,E1f,recall,44,0.4479166666666667
+S3,24-step event,ewma,E1f,recall,45,0.546875
+S3,24-step event,ewma,E1f,recall,46,0.4236111111111111
+S3,24-step event,ewma,E1f,post_event_fpr,42,0.09375
+S3,24-step event,ewma,E1f,post_event_fpr,43,0.09722222222222222
+S3,24-step event,ewma,E1f,post_event_fpr,44,0.14583333333333334
+S3,24-step event,ewma,E1f,post_event_fpr,45,0.11805555555555555
+S3,24-step event,ewma,E1f,post_event_fpr,46,0.1111111111111111
+S3,24-step event,cusum,E1f,f1,42,0.4249839021249195
+S3,24-step event,cusum,E1f,f1,43,0.4358974358974359
+S3,24-step event,cusum,E1f,f1,44,0.3155425219941349
+S3,24-step event,cusum,E1f,f1,45,0.4392462638076673
+S3,24-step event,cusum,E1f,f1,46,0.3718028696194635
+S3,24-step event,cusum,E1f,recall,42,0.5729166666666666
+S3,24-step event,cusum,E1f,recall,43,0.6197916666666666
+S3,24-step event,cusum,E1f,recall,44,0.4670138888888889
+S3,24-step event,cusum,E1f,recall,45,0.5868055555555556
+S3,24-step event,cusum,E1f,recall,46,0.5173611111111112
+S3,24-step event,cusum,E1f,post_event_fpr,42,0.7881944444444444
+S3,24-step event,cusum,E1f,post_event_fpr,43,0.8020833333333334
+S3,24-step event,cusum,E1f,post_event_fpr,44,0.7708333333333334
+S3,24-step event,cusum,E1f,post_event_fpr,45,0.8159722222222222
+S3,24-step event,cusum,E1f,post_event_fpr,46,0.6805555555555556
