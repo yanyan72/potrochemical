@@ -1,5 +1,7 @@
 # Supplementary Material Verification
 
+This report records the earlier verification of Tables S1–S3 and Fig. S1. See the [submission supplement index](README.md) for the current section numbers and the Fig. S2 source archive.
+
 **Manuscript checked:** English revised manuscript, 16 pages, file `石化储运可信度论文_英文版_删改版 (2).pdf`, dated 7 December 2026. The full-text scan identified five numbered citation locations covering Table S1, Table S2, Table S3, and Fig. S1.
 
 | Citation | Verification |
@@ -19,7 +21,7 @@ The underlying experiment conditions, numerical comparisons, and conclusions agr
 
 ## Files and checks
 
-- The [English PDF](Supplementary_Material.pdf), [Markdown source](Supplementary_Material.md), and [heatmap](Fig_S1.png) reuse the table selection, numbering, and heatmap layout of the 6 December supplementary draft.
+- The [earlier two-page PDF](https://github.com/yanyan72/potrochemical/blob/b1e5460fb4d9dbe9e5b35f427de2003384d59e59/supplementary/Supplementary_Material.pdf), [Markdown source](Supplementary_Material.md), and [heatmap](Fig_S1.png) reuse the table selection, numbering, and heatmap layout of the 6 December supplementary draft.
 - The [README](README.md) maps each citation to its frozen data and provides reproduction commands. The two scripts verify and rebuild the CSVs, heatmap, and PDF from the repository checkout.
 - The table check used 275 seed-level input values. The figure check used 410 run-level MAEs, including the six scenarios, suite consistency checks, and channel strata. The 410 MAEs also recomputed directly from stored predictions and proxy targets in the five SHA-256-verified evaluation archives.
 - All twelve input CSVs matched the snapshots cited as references 17 and 18 byte for byte. PDF text, page layout, and the two linked source references were checked. The result uses the frozen experiment artifacts.
