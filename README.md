@@ -2,7 +2,7 @@
 
 ## 论文补充材料
 
-IEEE Sensors Journal 投稿版补充材料共 4 页，包含 Tables S1–S3 和 Figs. S1–S2。图表对应正文第 IV-A、IV-D 和 IV-E 节，涵盖残差检测、时间累积与工况切换重置、不同故障时长下的检测与恢复、六种模拟场景下的温度暴露代理预测，以及不同故障组合下的检出率比较。
+IEEE Sensors Journal 投稿版补充材料共 3 页，包含表 S1–S3、图 S1 和评价指标定义，对应正文第 IV-A、IV-B、IV-D 和 IV-E 节。故障组合检出率比较见正文图 2。
 
 - [英文补充材料 PDF](supplementary/Supplementary_Material.pdf)
 - [补充材料索引与复现说明](supplementary/README.md)，含各图表对应的正文位置和冻结的实验数据来源

@@ -1,6 +1,6 @@
 # Supplementary Material Verification
 
-This report records the earlier verification of Tables S1–S3 and Fig. S1. See the [submission supplement index](README.md) for the current section numbers and the Fig. S2 source archive.
+This report records the earlier verification of Tables S1–S3 and Fig. S1. See the [submission supplement index](README.md) for the current section numbers and the source archive for Fig. 2 in the main manuscript.
 
 **Manuscript checked:** English revised manuscript, 16 pages, file `石化储运可信度论文_英文版_删改版 (2).pdf`, dated 7 December 2026. The full-text scan identified five numbered citation locations covering Table S1, Table S2, Table S3, and Fig. S1.
 

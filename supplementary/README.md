@@ -1,6 +1,6 @@
 # Supplementary Material
 
-[IEEE Sensors Journal submission supplement (4 pages)](Supplementary_Material.pdf) · [Verification of Tables S1–S3 and Fig. S1](VERIFICATION.md)
+[IEEE Sensors Journal submission supplement (3 pages)](Supplementary_Material.pdf) · [Verification of Tables S1–S3 and Fig. S1](VERIFICATION.md)
 
 The supplement accompanies *Regime-Aware Sensor Trust Scores for Predicting a Temperature-Exposure Proxy in Petrochemical Storage and Transportation*. The section numbers below refer to the IEEE Sensors Journal manuscript. All inputs are archived simulation outputs.
 
@@ -13,11 +13,11 @@ The supplement accompanies *Regime-Aware Sensor Trust Scores for Predicting a Te
 | Table S2B | Section IV-A | [E1g](../results/logistics_e1g/logistics_e1g_20260922_v1). Compare conditional EWMA reset (`ewma`) and retain (`carry`) for the cross-transition event (`switch_before6`, contaminated copy, full timeline) and clean-copy FPR after delayed record update (`switch_delay12`, `record_transition`). |
 | Table S3 | Section IV-A | [E1f](../results/logistics_e1f/logistics_e1f_20260921_v1). Select conditional residuals under 1× bias with two events per sequence (`steady_d12_n2_m1`, `duration24`). Use the contaminated copy and all regimes and time points. Post-event FPR uses the 12-step recovery window. |
 | Fig. S1 | Section IV-E | [RQ3 independent confirmation](../results/rq3_prediction/rq3_selective_confirmation_20261030_v1). Select `arrival_proxy`, the six prespecified views, all batches, and arms N, NG, SG, SR, and SA. Average runs 0 and 1 within each seed, then average seeds 42–46 for each cell. Use paired differences from the unrounded means. |
-| Fig. S2 | Section IV-D | [RQ2 independent confirmation archive](../results/rq2_confirmation/20261102). Using the restored `run_v1/metrics_by_seed.csv`, compare pointwise recall for the full 24-state model and its restricted 12-state ablation, paired by seed and stratified by fault combination, bias magnitude (2× or 4×), and record timing (timely or 12-step delayed). See the [archive restoration guide](../docs/RQ2_CONFIRMATION_20261102.md#复现与资料). |
+| Fig. 2 (main manuscript) | Section IV-D | [RQ2 independent confirmation archive](../results/rq2_confirmation/20261102). Using the restored `run_v1/metrics_by_seed.csv`, compare pointwise recall for the full 24-state model and its restricted 12-state ablation, paired by seed and stratified by fault combination, bias magnitude (2× or 4×), and record timing (timely or 12-step delayed). See the [archive restoration guide](../docs/RQ2_CONFIRMATION_20261102.md#复现与资料). |
 
 For Tables S1–S3, each source directory contains `config.yaml`, `metadata.json` with the original implementation commit, the seed-level `metrics_by_seed.csv`, the archived `summary.csv`, and seed-level experiment artifacts. Fig. S1 uses `metrics_by_repeat.csv` and `paired_summary.csv`. Its configuration, original commits, and the archived predictions and targets remain in the RQ3 source directory. See the [archive restoration and verification guide](../docs/RQ3_CONFIRMATION_REPRODUCE_20261030.md).
 
-The manuscript's [scoring snapshot, reference 22](https://github.com/yanyan72/potrochemical/tree/434b50260fb06e470e47a1a6721a5368f299e13a) and [confirmation snapshot, reference 23](https://github.com/yanyan72/potrochemical/tree/26193f224db2c58a271aa8f75a26f8191d6163e3) contain byte-identical copies of the twelve CSV inputs used here.
+The manuscript's [scoring snapshot](https://github.com/yanyan72/potrochemical/tree/434b50260fb06e470e47a1a6721a5368f299e13a) and [confirmation snapshot](https://github.com/yanyan72/potrochemical/tree/26193f224db2c58a271aa8f75a26f8191d6163e3) contain byte-identical copies of the twelve CSV inputs used here.
 
 ## Data files
 
@@ -30,7 +30,7 @@ The manuscript's [scoring snapshot, reference 22](https://github.com/yanyan72/po
 
 ## Reproduce Tables S1–S3 and Fig. S1
 
-The scripts below reproduce the [earlier two-page supplement](https://github.com/yanyan72/potrochemical/blob/b1e5460fb4d9dbe9e5b35f427de2003384d59e59/supplementary/Supplementary_Material.pdf) from the [archived Markdown](Supplementary_Material.md) and frozen inputs. Fig. S2 is documented in the archive row above and included in the submission PDF.
+The scripts below reproduce the [earlier two-page supplement](https://github.com/yanyan72/potrochemical/blob/b1e5460fb4d9dbe9e5b35f427de2003384d59e59/supplementary/Supplementary_Material.pdf) from the [archived Markdown](Supplementary_Material.md) and frozen inputs. The submission PDF also defines the evaluation metrics described in Section IV-B. The source archive for Fig. 2 in the main manuscript is linked above.
 
 Run from the repository root in a Python environment with Matplotlib (heatmap), Markdown-it-py (Markdown tables), and ReportLab (PDF). To produce a separate copy, use the same empty or new output directory for both scripts.
 
